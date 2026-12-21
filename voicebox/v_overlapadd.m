@@ -29,7 +29,7 @@ function [x,zo]=v_overlapadd(f,win,inc)
 %                 output samples. 
 %
 
-%	   Copyright (C) Mike Brookes 2009
+%	   Copyright (C) Mike Brookes 2009-2026
 %      Version Date: 2026-12-21
 %
 %   VOICEBOX is a MATLAB toolbox for speech processing.
