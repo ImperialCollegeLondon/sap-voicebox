@@ -19,6 +19,7 @@ function [x,zo]=v_overlapadd(f,win,inc)
 %                   If processing the input in chunks, WIN should be replaced by
 %                   ZI on the second and subsequent calls where ZI is the saved
 %                   output state from the previous call.
+%                   Chunked processing also supports the default rectangular window.
 %          INC      gives the time increment (in samples) between
 %                   succesive frames [default = NW].
 %
@@ -55,7 +56,7 @@ if nargin<2
 end
 if isstruct(win)
     w=win.w;
-    if ~numel(w) && length(w)~=nf
+    if ~isempty(w) && length(w)~=nf
         error('window length does not match frames size');
     end
     inc=win.inc;
