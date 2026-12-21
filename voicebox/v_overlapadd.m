@@ -21,7 +21,7 @@ function [x,zo]=v_overlapadd(f,win,inc)
 %                   output state from the previous call.
 %                   Chunked processing also supports the default rectangular window.
 %          INC      gives the time increment (in samples) between
-%                   succesive frames [default = NW].
+%                   successive frames [default = NW].
 %
 % Outputs: X(N,1) is the output signal. The number of output samples is N=NW+(NR-1)*INC.   
 %          ZO     Contains the saved state to allow a long signal
@@ -30,7 +30,7 @@ function [x,zo]=v_overlapadd(f,win,inc)
 %
 
 %	   Copyright (C) Mike Brookes 2009
-%      Version: $Id: v_overlapadd.m 10865 2018-09-21 17:22:45Z dmb $
+%      Version Date: 2026-12-21
 %
 %   VOICEBOX is a MATLAB toolbox for speech processing.
 %   Home page: https://imperialcollegelondon.github.io/sap-voicebox/index.html
