@@ -4,7 +4,7 @@
 <head>
   <title>Description of v_clippoint</title>
   <meta name="keywords" content="v_clippoint">
-  <meta name="description" content="Plot points that lie within a bounding rectangle">
+  <meta name="description" content="V_CLIPPOINT Determine if a point is within a bounding rectangle and optionally plot it">
   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
   <meta name="generator" content="m2html &copy; 2003 Guillaume Flandin">
   <meta name="robots" content="index, follow">
@@ -19,13 +19,13 @@
 </h1>
 
 <h2><a name="_name"></a>PURPOSE <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
-<div class="box"><strong>Plot points that lie within a bounding rectangle</strong></div>
+<div class="box"><strong>V_CLIPPOINT Determine if a point is within a bounding rectangle and optionally plot it</strong></div>
 
 <h2><a name="_synopsis"></a>SYNOPSIS <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
 <div class="box"><strong>function xy=v_clippoint(xyin,ax,pspec) </strong></div>
 
 <h2><a name="_description"></a>DESCRIPTION <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
-<div class="fragment"><pre class="comment"> Plot points that lie within a bounding rectangle
+<div class="fragment"><pre class="comment">V_CLIPPOINT Determine if a point is within a bounding rectangle and optionally plot it
 
    Usage: ax=[-1 1 -1 1];                                      % define the boundaries of the clipping rectangle
           v_clippoint([-2 0; 0.3 0.4; 0.5 3; -0.2 0.6]',ax);   % plot the points that lie within the rectangle
@@ -56,7 +56,7 @@ This function is called by:
 
 <h2><a name="_source"></a>SOURCE CODE <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
 <div class="fragment"><pre>0001 <a name="_sub0" href="#_subfunctions" class="code">function xy=v_clippoint(xyin,ax,pspec)</a>
-0002 <span class="comment">% Plot points that lie within a bounding rectangle</span>
+0002 <span class="comment">%V_CLIPPOINT Determine if a point is within a bounding rectangle and optionally plot it</span>
 0003 <span class="comment">%</span>
 0004 <span class="comment">%   Usage: ax=[-1 1 -1 1];                                      % define the boundaries of the clipping rectangle</span>
 0005 <span class="comment">%          v_clippoint([-2 0; 0.3 0.4; 0.5 3; -0.2 0.6]',ax);   % plot the points that lie within the rectangle</span>
@@ -71,7 +71,7 @@ This function is called by:
 0014 <span class="comment">%</span>
 0015 
 0016 <span class="comment">%      Copyright (C) Mike Brookes 2026</span>
-0017 <span class="comment">%      Version Date: 2026-11-18</span>
+0017 <span class="comment">%      Version Date: 2026-11-20</span>
 0018 <span class="comment">%</span>
 0019 <span class="comment">%   VOICEBOX is a MATLAB toolbox for speech processing.</span>
 0020 <span class="comment">%   Home page: https://imperialcollegelondon.github.io/sap-voicebox/index.html</span>

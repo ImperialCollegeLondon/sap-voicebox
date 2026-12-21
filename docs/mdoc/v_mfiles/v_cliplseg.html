@@ -4,7 +4,7 @@
 <head>
   <title>Description of v_cliplseg</title>
   <meta name="keywords" content="v_cliplseg">
-  <meta name="description" content="clip a line segment to a bounding rectangle">
+  <meta name="description" content="V_CLIPSEG Clip a line segment to a bounding rectangle and optionally plot it">
   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
   <meta name="generator" content="m2html &copy; 2003 Guillaume Flandin">
   <meta name="robots" content="index, follow">
@@ -19,13 +19,13 @@
 </h1>
 
 <h2><a name="_name"></a>PURPOSE <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
-<div class="box"><strong>clip a line segment to a bounding rectangle</strong></div>
+<div class="box"><strong>V_CLIPSEG Clip a line segment to a bounding rectangle and optionally plot it</strong></div>
 
 <h2><a name="_synopsis"></a>SYNOPSIS <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
 <div class="box"><strong>function xy=v_cliplseg(lseg,ax,lspec) </strong></div>
 
 <h2><a name="_description"></a>DESCRIPTION <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
-<div class="fragment"><pre class="comment"> clip a line segment to a bounding rectangle
+<div class="fragment"><pre class="comment">V_CLIPSEG Clip a line segment to a bounding rectangle and optionally plot it
 
  Usage: (1) ax=[-1 1 -1 1];                            % define clipping rectangle
             v_cliplseg([-0.3 -0.4; 2 1]',ax,'-ko');    % plot portion of line within rectangle
@@ -61,7 +61,7 @@ This function is called by:
 
 <h2><a name="_source"></a>SOURCE CODE <a href="#_top"><img alt="^" border="0" src="../up.png"></a></h2>
 <div class="fragment"><pre>0001 <a name="_sub0" href="#_subfunctions" class="code">function xy=v_cliplseg(lseg,ax,lspec)</a>
-0002 <span class="comment">% clip a line segment to a bounding rectangle</span>
+0002 <span class="comment">%V_CLIPSEG Clip a line segment to a bounding rectangle and optionally plot it</span>
 0003 <span class="comment">%</span>
 0004 <span class="comment">% Usage: (1) ax=[-1 1 -1 1];                            % define clipping rectangle</span>
 0005 <span class="comment">%            v_cliplseg([-0.3 -0.4; 2 1]',ax,'-ko');    % plot portion of line within rectangle</span>
@@ -81,7 +81,7 @@ This function is called by:
 0019 <span class="comment">%</span>
 0020 
 0021 <span class="comment">%      Copyright (C) Mike Brookes 2026</span>
-0022 <span class="comment">%      Version Date: 2026-11-18</span>
+0022 <span class="comment">%      Version Date: 2026-11-20</span>
 0023 <span class="comment">%</span>
 0024 <span class="comment">%   VOICEBOX is a MATLAB toolbox for speech processing.</span>
 0025 <span class="comment">%   Home page: https://imperialcollegelondon.github.io/sap-voicebox/index.html</span>
